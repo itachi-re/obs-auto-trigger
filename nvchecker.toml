@@ -290,7 +290,30 @@ source = "git"
 git = "https://github.com/zed-industries/zed.git"
 use_max_tag = true
 
+# ── .NET ──────────────────────────────────────────────────────────────────────
+# Version = SDK version (matches %global sdk_version in the spec and the
+# dotnet-sdk-<ver>-linux-x64.tar.gz in _service). Runtime is tracked separately
+# because %global runtime_version differs from the SDK band.
 
+[dotnet10]
+source = "regex"
+url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json"
+regex = '"latest-sdk":\s*"([^"]+)"'
+
+[dotnet10-runtime]
+source = "regex"
+url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json"
+regex = '"latest-runtime":\s*"([^"]+)"'
+
+[dotnet11]
+source = "regex"
+url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json"
+regex = '"latest-sdk":\s*"([^"]+)"'
+
+[dotnet11-runtime]
+source = "regex"
+url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json"
+regex = '"latest-runtime":\s*"([^"]+)"'
 # ══════════════════════════════════════════════════════════════════════════════
 # Download managers
 # ══════════════════════════════════════════════════════════════════════════════
