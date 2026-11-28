@@ -295,25 +295,25 @@ use_max_tag = true
 # dotnet-sdk-<ver>-linux-x64.tar.gz in _service). Runtime is tracked separately
 # because %global runtime_version differs from the SDK band.
 
-[dotnet10]
+[dotnet]
 source = "regex"
 url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json"
 regex = '"latest-sdk":\s*"([^"]+)"'
 
-[dotnet10-runtime]
-source = "regex"
-url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json"
-regex = '"latest-runtime":\s*"([^"]+)"'
+# [dotnet10-runtime]
+# source = "regex"
+# url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json"
+# regex = '"latest-runtime":\s*"([^"]+)"'
 
-[dotnet11]
-source = "regex"
-url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json"
-regex = '"latest-sdk":\s*"([^"]+)"'
+# [dotnet11]
+# source = "regex"
+# url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json"
+# regex = '"latest-sdk":\s*"([^"]+)"'
 
-[dotnet11-runtime]
-source = "regex"
-url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json"
-regex = '"latest-runtime":\s*"([^"]+)"'
+# [dotnet11-runtime]
+# source = "regex"
+# url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json"
+# regex = '"latest-runtime":\s*"([^"]+)"'
 # ══════════════════════════════════════════════════════════════════════════════
 # Download managers
 # ══════════════════════════════════════════════════════════════════════════════
