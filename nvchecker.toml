@@ -473,7 +473,7 @@ use_max_tag = true
 [Mesa]
 source = "git"
 git = "https://gitlab.freedesktop.org/mesa/mesa.git"
-use_commit = true
+use_max_tag = true
 
 [shaderc]
 source = "git"
