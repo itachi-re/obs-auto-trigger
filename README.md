@@ -16,7 +16,7 @@
 [![License](https://img.shields.io/github/license/itachi-re/obs-auto-trigger?style=flat-square&label=license)](LICENSE)
 
 [![nvchecker](https://img.shields.io/badge/powered%20by-nvchecker-blue?style=flat-square)](https://nvchecker.readthedocs.io/)
-[![Python 3.14](https://img.shields.io/badge/python-3.14-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Python 3.x](https://img.shields.io/badge/python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
 <sub>Automated upstream version tracking for the openSUSE Build Service project <a href="https://build.opensuse.org/project/show/home:itachi_re"><code>home:itachi_re</code></a>.</sub>
