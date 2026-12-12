@@ -352,6 +352,11 @@ source = "git"
 git = "https://github.com/anefzaoui/misterdownloadmanager.git"
 use_latest_release = true
 
+[nexonic-download-manager]
+source = "git"
+git = "https://github.com/nexonic-technologies/nexonic-download-manager.git"
+include_regex = "^v[0-9]+\\.[0-9]+\\.[0-9]+$"
+
 [yt-dlp]
 source = "git"
 git = "https://github.com/yt-dlp/yt-dlp"
